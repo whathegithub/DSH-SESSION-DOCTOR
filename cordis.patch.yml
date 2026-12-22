@@ -1,0 +1,11 @@
+- insert:
+    - id: session-doctor
+      name: 'dsh-plugin-session-doctor'
+    - id: session-doctor-host
+      name: 'dsh-plugin-session-doctor/host'
+      config:
+        enabled: true
+    - id: session-doctor-tool
+      name: 'dsh-plugin-session-doctor/tool'
+      config:
+        enabled: true

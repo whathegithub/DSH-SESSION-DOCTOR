@@ -1,0 +1,65 @@
+{
+  "name": "dsh-plugin-session-doctor",
+  "version": "1.0.0",
+  "description": "Session Doctor: diagnose why DSH sessions or turns are slow. Adds a 体检 drawer to each conversation header, a read-only /api/session-doctor endpoint, and a session_doctor agent tool; attributes wall time and explains root causes (push validation, waiting/polling, broad scans, model inference) with step evidence.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "diagnostics",
+    "performance",
+    "slow"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whathegithub/DSH-SESSION-DOCTOR.git"
+  },
+  "homepage": "https://github.com/whathegithub/DSH-SESSION-DOCTOR#readme",
+  "bugs": {
+    "url": "https://github.com/whathegithub/DSH-SESSION-DOCTOR/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./host": "./doctor-host.mjs",
+    "./tool": "./doctor-tool.mjs",
+    "./client": "./client.js",
+    "./core": "./core.mjs",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "doctor-host.mjs",
+    "doctor-tool.mjs",
+    "diagnose.mjs",
+    "core.mjs",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/test-core.mjs && node test/test-causes.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Doctor",
+    "description": "Adds a Checkup entry to each conversation header that explains why a session or turn was slow: model, tool, inter-step gap, compaction and tail attribution, plus root causes with step evidence (push validation, waiting/polling, broad scans, model inference), slow calls, timed-out background jobs, and concurrent subagents. Also registers the session_doctor agent tool."
+  }
+}
